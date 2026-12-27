@@ -5,16 +5,17 @@ Summary(pt_BR.UTF-8):	Dicionário de espanhol para o aspell
 Name:		aspell-es
 Version:	1.11
 %define	subv	2
-Release:	3
+Release:	4
 Epoch:		1
 License:	GPL v2
 Group:		Applications/Text
-Source0:	http://ftp.gnu.org/gnu/aspell/dict/es/aspell6-es-%{version}-%{subv}.tar.bz2
+Source0:	https://ftp.gnu.org/gnu/aspell/dict/es/aspell6-es-%{version}-%{subv}.tar.bz2
 # Source0-md5:	8406336a89c64e47e96f4153d0af70c4
 URL:		http://aspell.sourceforge.net/
-BuildRequires:	aspell >= 3:0.60.0
+# first release with dictionary hashes independent of size_t
+BuildRequires:	aspell >= 3:0.60.8.3-2
 BuildRequires:	which
-Requires:	aspell >= 3:0.60.0
+Requires:	aspell >= 3:0.60.8.3-2
 BuildArch:	noarch
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
